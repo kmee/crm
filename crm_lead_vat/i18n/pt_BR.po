@@ -29,7 +29,7 @@ msgid ""
 msgstr ""
 "<span class=\"fa fa-exclamation-triangle text-warning oe_edit_only\" title="
 "\"Ao salvar esta alteração, o número de IVA do cliente também será "
-"atualizado.\" invisible=\"partner_vat_update == Falso\"/>"
+"atualizado.\" invisible=\"partner_vat_update == False\"/>"
 
 #. module: crm_lead_vat
 #: model:ir.model,name:crm_lead_vat.model_crm_lead
